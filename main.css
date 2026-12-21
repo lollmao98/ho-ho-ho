@@ -58,8 +58,8 @@ body {
 }
 
 #picker img {
-    width: 120px;
-    height: 120px;
+    width: 125px;
+    height: 125px;
     padding: 4px;
     object-fit: contain;
     border: 3px solid transparent;
@@ -68,6 +68,6 @@ body {
 }
 
 #picker input:checked + img {
-    border-color: green;
+    border-color: greenyellow;
     background: #e5f3e9;
 }
