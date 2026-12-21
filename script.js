@@ -16,7 +16,7 @@ function setPlacing(active) {
 hangBtn.addEventListener("click", () => setPlacing(true));
 cancelBtn.addEventListener("click", () => setPlacing(false));
 
-tree.addEventListener("click"), (e) => {
+tree.addEventListener("click", (e) => {
     if (!isPlacing) return;
 
     const msg = prompt("Write a message for this gift:");
@@ -33,3 +33,7 @@ tree.addEventListener("click"), (e) => {
     img.style.top = y + "%";
 
     img.addEventListener("click", () => alert(msg));
+
+    tree.appendChild(img);
+    setPlacing(false);
+});
