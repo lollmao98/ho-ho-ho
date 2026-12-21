@@ -11,24 +11,24 @@ const firebaseConfig = {
 firebase.initializeApp(firebaseConfig);
 const notebook = firebase.database().ref("gifts");
 
-
-
 const tree = document.getElementById("tree");
 const hangBtn = document.getElementById("hangButton");
 const cancelBtn = document.getElementById("cancelButton");
 const hint = document.getElementById("hint");
+const picker = document.getElementById("picker");
 
 const gifts = ["gift1.png", "gift2.png", "gift3.png"];
 let isPlacing = false;
-
 
 function setPlacing(active) {
     isPlacing = active;
     tree.classList.toggle("placing", active);
     hint.hidden = !active;
+    picker.hidden = !active;
     cancelBtn.hidden = !active;
     hangBtn.hidden = active;
 }
+
 hangBtn.addEventListener("click", () => setPlacing(true));
 cancelBtn.addEventListener("click", () => setPlacing(false));
 
@@ -41,9 +41,10 @@ tree.addEventListener("click", (e) => {
     const rect = tree.getBoundingClientRect();
     const x = ((e.clientX - rect.left) / rect.width) * 100;
     const y = ((e.clientY - rect.top) / rect.height) * 100;
-    
+
+    const selected = document.querySelector('input[name="giftChoice"]:checked');
     const img = document.createElement("img");
-    img.src = gifts[Math.floor(Math.random() * gifts.length)];
+    img.src = selected ? selected.value : gifts[0];
     img.className = "gift";
     img.style.left = x + "%";
     img.style.top = y + "%";
