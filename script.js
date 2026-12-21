@@ -1,3 +1,18 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyBTsYZ9v3maI-48cC9v8Hht0GgD3MkcvfM",
+  authDomain: "noelle-57b16.firebaseapp.com",
+  databaseURL: "https://noelle-57b16-default-rtdb.firebaseio.com",
+  projectId: "noelle-57b16",
+  storageBucket: "noelle-57b16.firebasestorage.app",
+  messagingSenderId: "770533287305",
+  appId: "1:770533287305:web:18a89cba00936d8e67ed58"
+};
+
+firebase.initializeApp(firebaseConfig);
+const notebook = firebase.database().ref("gifts");
+
+
+
 const tree = document.getElementById("tree");
 const hangBtn = document.getElementById("hangButton");
 const cancelBtn = document.getElementById("cancelButton");
