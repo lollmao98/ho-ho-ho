@@ -58,12 +58,12 @@ body {
 }
 
 #picker img {
-    width: 125px;
-    height: 125px;
+    width: 130px;
+    height: 130px;
     padding: 4px;
     object-fit: contain;
     border: 3px solid transparent;
-    border-radius: 12px;
+    border-radius: 11px;
     cursor: pointer;
 }
 
