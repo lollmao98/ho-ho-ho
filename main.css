@@ -58,8 +58,8 @@ body {
 }
 
 #picker img {
-    width: 90px;
-    height: 90px;
+    width: 85px;
+    height: 85px;
     padding: 4px;
     object-fit: contain;
     border: 3px solid transparent;
