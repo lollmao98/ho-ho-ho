@@ -13,3 +13,8 @@ function setPlacing(active) {
     cancelBtn.hidden = !active;
     hangBtn.hidden = active;
 }
+hangBtn.addEventListener("click", () => setPlacing(true));
+cancelBtn.addEventListener("click", () => setPlacing(false));
+
+tree.addEventListener("click", (e) => {
+    if (!isPlacing) return;
