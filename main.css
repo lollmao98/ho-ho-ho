@@ -1,5 +1,5 @@
 h1 {
-    color: white;
+    color: burlywood;
     font-size: 30px;
 }
 #tree {
@@ -32,4 +32,10 @@ h1 {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+body {
+    background: #1a2e1a;
+    color: black;
+    text-align: center;
+    font-family: sans-serif;
 }
